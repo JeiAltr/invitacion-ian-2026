@@ -1,0 +1,588 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=5.0">
+    <title>🎓 Fiesta de Promoción — Ian Condor Fabian 2026</title>
+
+    <!-- SEO & Open Graph (WhatsApp preview) -->
+    <meta name="description" content="¡Estás invitado a la Fiesta de Promoción de Ian Condor Fabian! Promoción 2026 🎓⚽🎉">
+    <meta property="og:title" content="🎓 ¡Estás Invitado! — Fiesta de Promoción de Ian">
+    <meta property="og:description" content="Ian Condor Fabian te invita a celebrar su graduación. ¡No faltes! 🥳🎊⚽">
+    <meta property="og:image" content="/foto1.jpeg">
+    <meta property="og:type" content="website">
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="🎓 Fiesta de Promoción — Ian Condor Fabian">
+    <meta name="twitter:description" content="¡Estás invitado! Celebremos juntos la promoción de Ian 🎉">
+    <meta name="twitter:image" content="/foto1.jpeg">
+    <meta name="theme-color" content="#0a0a1a">
+
+    <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🎓</text></svg>">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Montserrat:wght@300;400;600;700;800;900&family=Great+Vibes&family=Orbitron:wght@700;900&display=swap" rel="stylesheet">
+
+    <style>
+        *{margin:0;padding:0;box-sizing:border-box}
+        :root{
+            --neon-gold:#FFD700;--neon-cyan:#00f5ff;--neon-pink:#ff2d75;
+            --neon-purple:#a855f7;--dark:#050510;--glass:rgba(255,255,255,0.04);
+        }
+        html{scroll-behavior:smooth;scroll-snap-type:y mandatory}
+        body{
+            font-family:'Montserrat',sans-serif;background:var(--dark);
+            color:#fff;overflow-x:hidden;-webkit-tap-highlight-color:transparent;
+        }
+
+        /* ===== SECCIONES FULLSCREEN ===== */
+        .section{
+            min-height:100vh;min-height:100dvh;
+            display:flex;flex-direction:column;align-items:center;justify-content:center;
+            position:relative;overflow:hidden;
+            scroll-snap-align:start;scroll-snap-stop:always;
+            padding:30px 20px;
+        }
+
+        /* ===== INTRO ===== */
+        #intro{
+            background:radial-gradient(ellipse at center,#0d0d2b 0%,#050510 70%);
+            cursor:pointer;
+        }
+        #intro::before{
+            content:'';position:absolute;inset:0;
+            background:url("data:image/svg+xml,%3Csvg width='60' height='60' xmlns='http://www.w3.org/2000/svg'%3E%3Ccircle cx='1' cy='1' r='1' fill='rgba(255,215,0,0.08)'/%3E%3C/svg%3E");
+            animation:bgScroll 60s linear infinite;
+        }
+        @keyframes bgScroll{to{background-position:1000px 1000px}}
+
+        .intro-cap{
+            font-size:clamp(80px,20vw,130px);
+            filter:drop-shadow(0 0 40px rgba(255,215,0,.7)) drop-shadow(0 0 80px rgba(255,215,0,.3));
+            animation:floatCap 3s ease-in-out infinite;position:relative;z-index:2;
+        }
+        @keyframes floatCap{0%,100%{transform:translateY(0) rotate(-3deg)}50%{transform:translateY(-20px) rotate(3deg)}}
+
+        .intro-line1{
+            font-family:'Great Vibes',cursive;font-size:clamp(1.8em,5.5vw,3.5em);
+            color:var(--neon-gold);margin-top:20px;
+            text-shadow:0 0 20px rgba(255,215,0,.5);
+            animation:fadeUp .8s ease .3s both;z-index:2;text-align:center;
+        }
+        .intro-line2{
+            font-family:'Bebas Neue',sans-serif;font-size:clamp(1em,3.5vw,2em);
+            letter-spacing:clamp(4px,1.5vw,10px);text-transform:uppercase;
+            color:rgba(255,255,255,.5);margin-top:10px;
+            animation:fadeUp .8s ease .6s both;z-index:2;
+        }
+        .intro-tap{
+            margin-top:40px;font-size:clamp(.75em,2.2vw,.9em);color:rgba(255,255,255,.4);
+            animation:blink 2s ease infinite;z-index:2;
+            display:flex;align-items:center;gap:8px;
+        }
+        .intro-tap .arrow{display:inline-block;animation:tapBounce 1.5s ease infinite;font-size:1.3em}
+        @keyframes tapBounce{0%,100%{transform:translateY(0)}50%{transform:translateY(8px)}}
+        @keyframes blink{0%,100%{opacity:.4}50%{opacity:1}}
+
+        .light-rays{
+            position:absolute;top:50%;left:50%;
+            width:clamp(200px,60vw,400px);height:clamp(200px,60vw,400px);
+            transform:translate(-50%,-50%);
+            background:conic-gradient(from 0deg,transparent,rgba(255,215,0,.06),transparent,rgba(0,245,255,.04),transparent,rgba(255,45,117,.04),transparent);
+            animation:rotateSlow 20s linear infinite;border-radius:50%;filter:blur(40px);
+        }
+        @keyframes rotateSlow{to{transform:translate(-50%,-50%) rotate(360deg)}}
+
+        /* ===== HERO ===== */
+        #hero{background:linear-gradient(180deg,#050510 0%,#0a0a30 50%,#050510 100%)}
+
+        .hero-pretitle{
+            font-weight:300;font-size:clamp(.75em,2.5vw,1.2em);
+            letter-spacing:clamp(3px,1vw,8px);text-transform:uppercase;
+            color:var(--neon-cyan);text-shadow:0 0 15px rgba(0,245,255,.5);
+            margin-bottom:10px;text-align:center;
+        }
+        .hero-name{
+            font-family:'Bebas Neue',sans-serif;
+            font-size:clamp(3em,13vw,8em);
+            line-height:.9;text-align:center;
+            background:linear-gradient(135deg,var(--neon-gold) 0%,#fff 40%,var(--neon-cyan) 70%,var(--neon-gold) 100%);
+            background-size:300% 300%;
+            -webkit-background-clip:text;-webkit-text-fill-color:transparent;background-clip:text;
+            animation:gradientShift 4s ease infinite;
+            filter:drop-shadow(0 0 30px rgba(255,215,0,.3));
+        }
+        @keyframes gradientShift{0%{background-position:0% 50%}50%{background-position:100% 50%}100%{background-position:0% 50%}}
+
+        .hero-badge{
+            margin-top:25px;
+            background:linear-gradient(135deg,rgba(255,215,0,.15),rgba(0,245,255,.1));
+            border:1px solid rgba(255,215,0,.3);border-radius:50px;
+            padding:clamp(8px,2vw,14px) clamp(20px,5vw,40px);
+            font-family:'Orbitron',sans-serif;font-weight:900;
+            font-size:clamp(1.2em,4.5vw,2.5em);color:var(--neon-gold);
+            letter-spacing:clamp(2px,1vw,6px);
+            text-shadow:0 0 20px rgba(255,215,0,.5);
+            animation:glowPulse 3s ease infinite;
+        }
+        @keyframes glowPulse{0%,100%{box-shadow:0 0 20px rgba(255,215,0,.2),inset 0 0 20px rgba(255,215,0,.05)}50%{box-shadow:0 0 40px rgba(255,215,0,.4),inset 0 0 30px rgba(255,215,0,.1)}}
+
+        .hero-subtitle{
+            margin-top:20px;font-size:clamp(.75em,2.3vw,1.1em);
+            color:rgba(255,255,255,.6);font-weight:300;
+            letter-spacing:clamp(1px,.8vw,4px);text-transform:uppercase;text-align:center;
+        }
+
+        .neon-line{
+            width:clamp(150px,55vw,320px);height:2px;margin:15px auto;
+            background:linear-gradient(90deg,transparent,var(--neon-gold),var(--neon-cyan),var(--neon-gold),transparent);
+            border-radius:2px;box-shadow:0 0 10px rgba(255,215,0,.4),0 0 20px rgba(0,245,255,.2);
+        }
+
+        /* ===== GALERÍA ===== */
+        #gallery{
+            background:linear-gradient(180deg,#050510 0%,#0a0520 50%,#050510 100%);
+            padding:50px 15px;
+        }
+        .gallery-title{
+            font-family:'Bebas Neue',sans-serif;
+            font-size:clamp(1.8em,6.5vw,3.5em);letter-spacing:clamp(3px,1vw,6px);
+            text-align:center;margin-bottom:25px;color:var(--neon-gold);
+            text-shadow:0 0 20px rgba(255,215,0,.4);
+        }
+
+        .photo-grid{
+            display:grid;grid-template-columns:repeat(2,1fr);
+            gap:clamp(8px,2vw,14px);width:100%;max-width:520px;
+        }
+        .photo-card{
+            position:relative;border-radius:clamp(10px,3vw,18px);overflow:hidden;
+            aspect-ratio:3/4;border:2px solid rgba(255,215,0,.2);
+            transition:all .4s cubic-bezier(.25,.46,.45,.94);cursor:pointer;
+        }
+        .photo-card:hover,.photo-card:active{
+            transform:scale(1.03);z-index:5;border-color:var(--neon-gold);
+            box-shadow:0 0 30px rgba(255,215,0,.3),0 20px 40px rgba(0,0,0,.5);
+        }
+        .photo-card img{
+            width:100%;height:100%;object-fit:cover;
+            transition:transform 8s ease;
+            filter:brightness(.9) contrast(1.05) saturate(1.1);
+        }
+        .photo-card:hover img,.photo-card:active img{transform:scale(1.15)}
+        .photo-card::after{
+            content:'';position:absolute;inset:0;
+            background:linear-gradient(180deg,transparent 40%,rgba(0,0,0,.75) 100%);pointer-events:none;
+        }
+        .photo-card .photo-label{
+            position:absolute;bottom:clamp(6px,2vw,12px);left:10px;right:10px;
+            font-size:clamp(.6em,1.8vw,.8em);font-weight:600;letter-spacing:1px;
+            text-transform:uppercase;color:var(--neon-gold);z-index:2;
+            text-shadow:0 2px 8px rgba(0,0,0,.8);
+        }
+
+        .photo-featured{grid-column:1/-1;aspect-ratio:16/10;border-color:rgba(0,245,255,.3)}
+        .photo-featured:hover,.photo-featured:active{
+            border-color:var(--neon-cyan);
+            box-shadow:0 0 30px rgba(0,245,255,.3),0 20px 40px rgba(0,0,0,.5);
+        }
+
+        /* ===== VIDEO ===== */
+        #video-section{
+            background:linear-gradient(180deg,#050510 0%,#100520 50%,#050510 100%);
+            padding:50px 15px;
+        }
+        .video-title{
+            font-family:'Bebas Neue',sans-serif;
+            font-size:clamp(1.5em,5.5vw,3em);letter-spacing:clamp(3px,1vw,6px);
+            text-align:center;margin-bottom:25px;color:var(--neon-pink);
+            text-shadow:0 0 20px rgba(255,45,117,.4);
+        }
+        .video-wrapper{
+            position:relative;width:100%;max-width:460px;
+            border-radius:clamp(12px,3vw,22px);overflow:hidden;
+            border:2px solid rgba(255,45,117,.3);
+            box-shadow:0 0 40px rgba(255,45,117,.15),0 20px 60px rgba(0,0,0,.5);
+            transition:all .4s ease;
+        }
+        .video-wrapper:hover,.video-wrapper:active{
+            border-color:var(--neon-pink);
+            box-shadow:0 0 60px rgba(255,45,117,.3),0 20px 60px rgba(0,0,0,.5);
+        }
+        .video-wrapper video{width:100%;display:block;border-radius:inherit}
+        .video-caption{
+            text-align:center;margin-top:15px;
+            font-size:clamp(.8em,2.3vw,.95em);color:rgba(255,255,255,.5);font-weight:300;
+        }
+
+        /* ===== LIGHTBOX ===== */
+        .lightbox{
+            position:fixed;inset:0;z-index:9999;background:rgba(0,0,0,.95);
+            display:none;align-items:center;justify-content:center;padding:20px;
+            cursor:zoom-out;backdrop-filter:blur(20px);
+        }
+        .lightbox.open{display:flex}
+        .lightbox img{
+            max-width:95%;max-height:90vh;max-height:90dvh;
+            border-radius:12px;object-fit:contain;
+            box-shadow:0 0 60px rgba(255,215,0,.2);animation:zoomIn .4s ease;
+        }
+        @keyframes zoomIn{from{transform:scale(.8);opacity:0}to{transform:scale(1);opacity:1}}
+        .lightbox-close{
+            position:absolute;top:clamp(10px,3vw,25px);right:clamp(10px,3vw,25px);
+            font-size:1.8em;color:#fff;cursor:pointer;
+            width:45px;height:45px;border-radius:50%;
+            background:rgba(255,255,255,.1);display:flex;align-items:center;justify-content:center;
+            transition:background .3s;z-index:10000;border:none;
+        }
+        .lightbox-close:hover{background:rgba(255,255,255,.2)}
+
+        /* ===== DETALLES ===== */
+        #details{
+            background:linear-gradient(180deg,#050510 0%,#0a1020 50%,#050510 100%);
+            padding:50px 20px;
+        }
+        .details-title{
+            font-family:'Bebas Neue',sans-serif;
+            font-size:clamp(1.8em,6.5vw,3.5em);letter-spacing:clamp(3px,1vw,6px);
+            text-align:center;margin-bottom:30px;color:var(--neon-cyan);
+            text-shadow:0 0 20px rgba(0,245,255,.4);
+        }
+
+        .detail-cards{display:flex;flex-direction:column;gap:15px;width:100%;max-width:430px}
+        .d-card{
+            background:linear-gradient(135deg,var(--glass),rgba(255,215,0,.03));
+            border:1px solid rgba(255,215,0,.15);border-radius:20px;
+            padding:clamp(20px,4vw,30px) clamp(16px,3vw,24px);
+            text-align:center;position:relative;overflow:hidden;
+            backdrop-filter:blur(15px);transition:all .4s ease;
+        }
+        .d-card::before{
+            content:'';position:absolute;top:-1px;left:20%;right:20%;height:2px;
+            background:linear-gradient(90deg,transparent,var(--neon-gold),transparent);border-radius:2px;
+        }
+        .d-card:hover,.d-card:active{
+            transform:translateY(-4px);border-color:rgba(255,215,0,.4);
+            box-shadow:0 15px 40px rgba(255,215,0,.1);
+        }
+        .d-card .d-icon{font-size:clamp(32px,8vw,48px);display:block;margin-bottom:10px}
+        .d-card .d-label{
+            font-size:clamp(.6em,1.8vw,.75em);text-transform:uppercase;
+            letter-spacing:clamp(2px,.8vw,5px);color:var(--neon-gold);font-weight:700;
+        }
+        .d-card .d-value{
+            font-family:'Bebas Neue',sans-serif;
+            font-size:clamp(1.3em,4.5vw,2.2em);letter-spacing:2px;margin-top:6px;color:#fff;
+        }
+        .d-card .d-value.pending{
+            color:rgba(255,215,0,.5);font-family:'Montserrat',sans-serif;
+            font-size:clamp(.85em,2.5vw,1em);font-weight:600;letter-spacing:3px;
+        }
+
+        /* ===== MENSAJE ===== */
+        #message{
+            background:linear-gradient(180deg,#050510 0%,#150a25 50%,#050510 100%);
+            padding:50px 20px;text-align:center;
+        }
+        .msg-box{
+            max-width:430px;width:100%;
+            background:linear-gradient(135deg,rgba(168,85,247,.08),rgba(0,245,255,.05));
+            border:1px solid rgba(168,85,247,.2);border-radius:24px;
+            padding:clamp(25px,5vw,45px) clamp(18px,4vw,30px);
+            position:relative;overflow:hidden;
+        }
+        .msg-box::before{
+            content:'';position:absolute;top:-1px;left:10%;right:10%;height:2px;
+            background:linear-gradient(90deg,transparent,var(--neon-purple),var(--neon-cyan),transparent);
+        }
+        .msg-quote{
+            font-family:'Great Vibes',cursive;
+            font-size:clamp(1.5em,4.5vw,2.5em);color:var(--neon-gold);
+            text-shadow:0 0 15px rgba(255,215,0,.3);margin-bottom:20px;
+        }
+        .msg-text{
+            font-size:clamp(.88em,2.6vw,1.1em);line-height:1.9;
+            color:rgba(255,255,255,.8);font-weight:300;
+        }
+        .msg-text strong{color:var(--neon-gold);font-weight:600}
+        .msg-emoji{font-size:clamp(1.8em,5vw,2.5em);margin-top:25px;letter-spacing:clamp(4px,1.5vw,10px)}
+
+        /* ===== FOOTER ===== */
+        #footer{
+            background:radial-gradient(ellipse at center bottom,#1a0a30 0%,#050510 70%);
+            padding:60px 20px;text-align:center;
+        }
+        .footer-esperamos{
+            font-family:'Great Vibes',cursive;
+            font-size:clamp(2.2em,7.5vw,4.5em);color:var(--neon-gold);
+            text-shadow:0 0 30px rgba(255,215,0,.5),0 0 60px rgba(255,215,0,.2);
+            animation:glowText 3s ease infinite;
+        }
+        @keyframes glowText{0%,100%{text-shadow:0 0 30px rgba(255,215,0,.5)}50%{text-shadow:0 0 50px rgba(255,215,0,.8),0 0 80px rgba(255,215,0,.3)}}
+
+        .footer-nofaltes{
+            font-family:'Bebas Neue',sans-serif;
+            font-size:clamp(1.3em,4.5vw,2.5em);
+            letter-spacing:clamp(4px,1.5vw,10px);margin-top:10px;
+            background:linear-gradient(90deg,var(--neon-cyan),var(--neon-pink),var(--neon-gold));
+            background-size:200% 200%;
+            -webkit-background-clip:text;-webkit-text-fill-color:transparent;background-clip:text;
+            animation:gradientShift 3s ease infinite;
+        }
+        .footer-icons{
+            font-size:clamp(2em,6vw,3.5em);margin-top:25px;
+            letter-spacing:clamp(5px,2vw,12px);
+            filter:drop-shadow(0 0 10px rgba(255,215,0,.4));
+        }
+        .footer-hashtag{
+            margin-top:25px;font-size:clamp(.7em,2vw,.85em);
+            color:rgba(255,255,255,.3);letter-spacing:2px;font-weight:300;
+        }
+        .footer-credit{
+            margin-top:35px;font-size:clamp(.6em,1.6vw,.75em);
+            color:rgba(255,255,255,.2);letter-spacing:1px;
+        }
+
+        /* ===== CONFETI ===== */
+        .confetti-box{position:fixed;inset:0;z-index:9998;pointer-events:none;overflow:hidden}
+        .cft{position:absolute;top:-15px;animation:cftFall linear forwards;border-radius:2px}
+        @keyframes cftFall{
+            0%{transform:translateY(0) rotate(0deg) scale(1);opacity:1}
+            80%{opacity:1}
+            100%{transform:translateY(105vh) rotate(900deg) scale(.5);opacity:0}
+        }
+
+        /* ===== ESTRELLAS ===== */
+        .stars{position:fixed;inset:0;z-index:0;pointer-events:none}
+        .star{
+            position:absolute;width:2px;height:2px;background:#fff;border-radius:50%;
+            animation:twinkle linear infinite;
+        }
+        @keyframes twinkle{0%,100%{opacity:.15}50%{opacity:1}}
+
+        /* ===== SCROLL HINT ===== */
+        .scroll-hint{
+            position:absolute;bottom:clamp(15px,4vw,35px);left:50%;transform:translateX(-50%);
+            display:flex;flex-direction:column;align-items:center;gap:5px;
+            color:rgba(255,255,255,.3);font-size:clamp(.6em,1.8vw,.75em);
+            letter-spacing:3px;text-transform:uppercase;z-index:3;
+        }
+        .scroll-hint .chevron{
+            width:18px;height:18px;
+            border-right:2px solid rgba(255,215,0,.4);border-bottom:2px solid rgba(255,215,0,.4);
+            transform:rotate(45deg);animation:scrollDown 2s ease infinite;
+        }
+        @keyframes scrollDown{0%{transform:rotate(45deg) translateY(0);opacity:.4}50%{opacity:1}100%{transform:rotate(45deg) translateY(10px);opacity:.4}}
+
+        /* ===== REVEAL ===== */
+        .reveal{opacity:0;transform:translateY(50px);transition:all .8s cubic-bezier(.25,.46,.45,.94)}
+        .reveal.visible{opacity:1;transform:translateY(0)}
+        .reveal-left{opacity:0;transform:translateX(-50px);transition:all .8s cubic-bezier(.25,.46,.45,.94)}
+        .reveal-left.visible{opacity:1;transform:translateX(0)}
+        .reveal-scale{opacity:0;transform:scale(.8);transition:all .8s cubic-bezier(.25,.46,.45,.94)}
+        .reveal-scale.visible{opacity:1;transform:scale(1)}
+        @keyframes fadeUp{from{opacity:0;transform:translateY(30px)}to{opacity:1;transform:translateY(0)}}
+
+        /* ===== DESKTOP (tablets / laptops) ===== */
+        @media(min-width:768px){
+            .photo-grid{max-width:600px;gap:16px}
+            .detail-cards{flex-direction:row;max-width:700px}
+            .d-card{flex:1}
+            .msg-box{max-width:550px}
+        }
+        @media(min-width:1024px){
+            .photo-grid{max-width:700px}
+            .section{padding:40px 30px}
+        }
+
+        /* ===== LANDSCAPE MOBILE FIX ===== */
+        @media(max-height:500px) and (orientation:landscape){
+            .section{min-height:auto;padding:30px 20px;scroll-snap-align:none}
+            html{scroll-snap-type:none}
+            .intro-cap{font-size:60px}
+            .hero-name{font-size:3.5em}
+        }
+
+        /* ===== PREFERS REDUCED MOTION ===== */
+        @media(prefers-reduced-motion:reduce){
+            *,*::before,*::after{
+                animation-duration:.01ms !important;animation-iteration-count:1 !important;
+                transition-duration:.01ms !important;
+            }
+        }
+    </style>
+</head>
+<body>
+
+<!-- ESTRELLAS -->
+<div class="stars" id="stars"></div>
+<!-- CONFETI -->
+<div class="confetti-box" id="confettiBox"></div>
+<!-- LIGHTBOX -->
+<div class="lightbox" id="lightbox" onclick="closeLightbox()">
+    <button class="lightbox-close" onclick="closeLightbox()" aria-label="Cerrar">✕</button>
+    <img id="lightboxImg" src="" alt="Foto ampliada">
+</div>
+
+<!-- ========== INTRO ========== -->
+<section class="section" id="intro" onclick="openInvitation()">
+    <div class="light-rays"></div>
+    <div class="intro-cap">🎓</div>
+    <div class="intro-line1">Estás cordialmente invitado</div>
+    <div class="intro-line2">Fiesta de Promoción</div>
+    <div class="intro-tap">
+        <span class="arrow">👇</span> Toca para abrir tu invitación <span class="arrow">👇</span>
+    </div>
+</section>
+
+<!-- ========== HERO ========== -->
+<section class="section" id="hero" style="display:none">
+    <div class="hero-pretitle reveal">· Celebremos juntos la promoción de ·</div>
+    <div class="neon-line reveal"></div>
+    <h1 class="hero-name reveal">IAN<br>CONDOR<br>FABIAN</h1>
+    <div class="neon-line reveal"></div>
+    <div class="hero-badge reveal">PROMOCIÓN 2026</div>
+    <div class="hero-subtitle reveal">🎓 ¡Se graduó! Y lo quiere celebrar contigo 🎓</div>
+    <div class="scroll-hint"><span>Desliza</span><div class="chevron"></div></div>
+</section>
+
+<!-- ========== GALERÍA ========== -->
+<section class="section" id="gallery" style="display:none">
+    <div class="gallery-title reveal">📸 EL CRACK EN ACCIÓN</div>
+    <div class="photo-grid">
+        <div class="photo-card photo-featured reveal-scale" onclick="openLightbox(this)">
+            <img src="foto1.jpeg" alt="Ian — Unión Huancayo" loading="lazy" decoding="async">
+            <div class="photo-label">⚽ Puro Crack — Unión Huancayo</div>
+        </div>
+        <div class="photo-card reveal-left" onclick="openLightbox(this)" style="transition-delay:.1s">
+            <img src="foto3.jpeg" alt="Ian jugando fútbol" loading="lazy" decoding="async">
+            <div class="photo-label">🔥 En plena cancha</div>
+        </div>
+        <div class="photo-card reveal-left" onclick="openLightbox(this)" style="transition-delay:.2s">
+            <img src="foto4.jpeg" alt="Ian" loading="lazy" decoding="async">
+            <div class="photo-label">💪 Siempre listo</div>
+        </div>
+        <div class="photo-card photo-featured reveal-scale" onclick="openLightbox(this)" style="transition-delay:.3s">
+            <img src="foto2.jpeg" alt="Ian con su familia" loading="lazy" decoding="async">
+            <div class="photo-label">❤️ Familia es todo</div>
+        </div>
+    </div>
+</section>
+
+<!-- ========== VIDEO ========== -->
+<section class="section" id="video-section" style="display:none">
+    <div class="video-title reveal">🎬 UN MOMENTO ESPECIAL</div>
+    <div class="video-wrapper reveal-scale">
+        <video controls playsinline preload="metadata" poster="foto1.jpeg">
+            <source src="video.mp4" type="video/mp4">
+            Tu navegador no soporta video.
+        </video>
+    </div>
+    <div class="video-caption reveal">Dale play ▶️ y mira al campeón en acción</div>
+    <div class="scroll-hint" style="position:relative;margin-top:30px;bottom:auto;left:auto;transform:none">
+        <span>Desliza</span><div class="chevron"></div>
+    </div>
+</section>
+
+<!-- ========== DETALLES ========== -->
+<section class="section" id="details" style="display:none">
+    <div class="details-title reveal">📋 DETALLES DEL EVENTO</div>
+    <div class="detail-cards">
+        <div class="d-card reveal" style="transition-delay:.1s">
+            <span class="d-icon">📅</span>
+            <div class="d-label">Fecha</div>
+            <div class="d-value pending" id="eventDate">POR CONFIRMAR</div>
+        </div>
+        <div class="d-card reveal" style="transition-delay:.2s">
+            <span class="d-icon">⏰</span>
+            <div class="d-label">Hora</div>
+            <div class="d-value pending" id="eventTime">POR CONFIRMAR</div>
+        </div>
+        <div class="d-card reveal" style="transition-delay:.3s">
+            <span class="d-icon">📍</span>
+            <div class="d-label">Lugar</div>
+            <div class="d-value pending" id="eventPlace">POR CONFIRMAR</div>
+        </div>
+    </div>
+</section>
+
+<!-- ========== MENSAJE ========== -->
+<section class="section" id="message" style="display:none">
+    <div class="msg-box reveal-scale">
+        <div class="msg-quote">¡Es hora de celebrar!</div>
+        <p class="msg-text">
+            Con gran alegría y orgullo, queremos invitarte a la
+            <strong>fiesta de promoción</strong> de nuestro querido <strong>Ian</strong>. 🎓<br><br>
+            Este es un momento muy especial y no sería lo mismo sin tu presencia.
+            Ven a compartir con nosotros esta celebración llena de
+            <strong>alegría, música y buena comida</strong>. 🎶🥳<br><br>
+            ¡Tu compañía hará de esta fiesta una noche inolvidable!
+        </p>
+        <div class="msg-emoji">🎉🥳🎊🍻🎶</div>
+    </div>
+</section>
+
+<!-- ========== FOOTER ========== -->
+<section class="section" id="footer" style="display:none">
+    <div class="footer-esperamos reveal">¡Te esperamos!</div>
+    <div class="footer-nofaltes reveal">NO FALTES</div>
+    <div class="footer-icons reveal">🎓⚽🏆⚽🎓</div>
+    <div class="footer-hashtag reveal">#PromoIan2026 ✨</div>
+    <div class="footer-credit reveal">Hecho con ❤️ para Ian Condor Fabian</div>
+</section>
+
+<script>
+// ===== ESTRELLAS =====
+!function(){const c=document.getElementById('stars');for(let i=0;i<100;i++){const s=document.createElement('div');s.className='star';s.style.left=Math.random()*100+'%';s.style.top=Math.random()*100+'%';const sz=(Math.random()*2.5+.5)+'px';s.style.width=sz;s.style.height=sz;s.style.animationDuration=(Math.random()*4+2)+'s';s.style.animationDelay=(Math.random()*4)+'s';c.appendChild(s)}}();
+
+// ===== CONFETI =====
+function launchConfetti(n){
+    const box=document.getElementById('confettiBox'),
+          cl=['#FFD700','#00f5ff','#ff2d75','#a855f7','#2ED573','#FFA07A','#45B7D1','#FF6B6B','#F7DC6F','#BB8FCE'];
+    for(let i=0;i<n;i++) setTimeout(()=>{
+        const c=document.createElement('div');c.className='cft';
+        c.style.left=Math.random()*100+'%';
+        c.style.width=(Math.random()*10+6)+'px';
+        c.style.height=(Math.random()*10+6)+'px';
+        c.style.background=cl[Math.floor(Math.random()*cl.length)];
+        c.style.borderRadius=Math.random()>.5?'50%':'2px';
+        c.style.animationDuration=(Math.random()*3+3)+'s';
+        box.appendChild(c);setTimeout(()=>c.remove(),6500);
+    },i*35);
+}
+
+// ===== ABRIR =====
+function openInvitation(){
+    const intro=document.getElementById('intro');
+    intro.style.transition='all .8s cubic-bezier(.25,.46,.45,.94)';
+    intro.style.opacity='0';intro.style.transform='scale(1.1)';
+    setTimeout(()=>{
+        intro.style.display='none';
+        document.querySelectorAll('.section:not(#intro)').forEach(s=>s.style.display='flex');
+        launchConfetti(120);
+        setInterval(()=>launchConfetti(15),10000);
+        initReveal();
+    },500);
+}
+
+// ===== SCROLL REVEAL =====
+function initReveal(){
+    const obs=new IntersectionObserver(es=>{
+        es.forEach(e=>{if(e.isIntersecting)e.target.classList.add('visible')});
+    },{threshold:.12,rootMargin:'0px 0px -40px 0px'});
+    document.querySelectorAll('.reveal,.reveal-left,.reveal-scale').forEach(el=>obs.observe(el));
+}
+
+// ===== LIGHTBOX =====
+function openLightbox(card){
+    document.getElementById('lightboxImg').src=card.querySelector('img').src;
+    document.getElementById('lightbox').classList.add('open');
+    document.body.style.overflow='hidden';
+}
+function closeLightbox(){
+    document.getElementById('lightbox').classList.remove('open');
+    document.body.style.overflow='';
+}
+document.addEventListener('keydown',e=>{if(e.key==='Escape')closeLightbox()});
+</script>
+</body>
+</html>
